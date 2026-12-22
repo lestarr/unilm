@@ -21,6 +21,6 @@ setup(
         "Pillow==9.3.0",
     ],
     extras_require={
-        "dev": ["flake8==3.8.2", "isort==4.3.21", "black==19.10b0", "pre-commit==2.4.0"]
+        "dev": ["flake8==3.8.2", "isort==4.3.21", "black==26.10.1", "pre-commit==2.4.0"]
     },
 )
